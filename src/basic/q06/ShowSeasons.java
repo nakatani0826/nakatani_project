@@ -1,29 +1,36 @@
 package basic.q06;
 
 public class ShowSeasons {
-
 	public static void main(String[] args) {
-		int month = 9; //変更月
+		int month = 10; //変更月
 
-		if (month == 12 || month == 1 || month == 2) {
+		switch (month) {
+		case 12:
+		case 1:
+		case 2:
 			System.out.println("冬");
+			break;
 
-		} else if (month >= 3 && month <= 5) {
+		case 3:
+		case 4:
+		case 5:
 			System.out.println("春");
+			break;
 
-		} else if (month >= 6 && month <= 8) {
+		case 6:
+		case 7:
+		case 8:
 			System.out.println("夏");
+			break;
 
-		} else if (month >= 9 && month <= 11) {
+		case 9:
+		case 10:
+		case 11:
 			System.out.println("秋");
+			break;
 
-		} else {
+		default:
 			System.out.println("無効な月です");
 		}
 	}
-
-	{
-
-	}
-
 }
